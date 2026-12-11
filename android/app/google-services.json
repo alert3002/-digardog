@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "382298212300",
+    "project_id": "digardog-13561",
+    "storage_bucket": "digardog-13561.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382298212300:android:f8d9fdb317303c9c037f69",
+        "android_client_info": {
+          "package_name": "tj.digardog.digardog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvZFzxPq6LlNFayih7qUgsnHHKtQj5i50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
